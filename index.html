@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio Digital - Loja Online</title>
+    <link rel="stylesheet" type="text/css" href="../style/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Cardápio Digital</h1>
+        <nav>
+            <a href="#cardapio-secao">Menu</a>
+            <a href="#carrinho-secao">Carrinho</a>
+            <a href="#perfil-secao">Meu Perfil</a>
+        </nav>
+        <div id="controles">
+            <input type="text" id="busca" placeholder="Buscar...">
+            <select id="categoria-filtro">
+                <option value="">Todas as Categorias</option>
+                </select>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="cardapio-secao" class="secao-site">
+            <h2>Nossos Produtos</h2>
+            <div id="itens-cardapio-container" class="container-itens">
+                </div>
+        </section>
+
+        <section id="carrinho-secao" class="secao-site">
+            <h2>Seu Carrinho</h2>
+            <div id="itens-carrinho-container" class="container-itens">
+                </div>
+            <div id="total-carrinho">
+                <h3>Total: R$ <span id="valor-total">0,00</span></h3>
+            </div>
+            <button id="botao-finalizar-compra" disabled>Finalizar Compra</button>
+        </section>
+
+        <section id="perfil-secao" class="secao-site">
+            <h2>Meu Perfil</h2>
+            <div id="info-perfil">
+                <p><strong>Nome:</strong> <span id="nome-usuario">Visitante</span></p>
+                <p><strong>Email:</strong> <span id="email-usuario">N/A</span></p>
+                <p><strong>numero</strong> <span  id="numero-usuario">admin</span></p>
+            </div>
+            <button id="botao-login">Fazer Login</button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; JJ devs. Todos os direitos reservados.</p>
+    </footer>
+  
+    
+ 
+    <script src="../script/script.js"></script>
+
+</body>
+</html>
